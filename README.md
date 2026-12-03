@@ -69,7 +69,7 @@ This library is released under the [MIT license](http://opensource.org/licenses/
 
 
 [ico-version]: https://img.shields.io/packagist/v/DavidePastore/LoremPixel-Twig-Extension.svg?style=flat-square
-[ico-github-actions]: https://github.com/DavidePastore/LoremPixel-Twig-Extension/workflows/Continuous%20Integration/badge.svg?branch=master
+[ico-github-actions]: https://github.com/DavidePastore/LoremPixel-Twig-Extension/actions/workflows/continuous-integration.yml/badge.svg?branch=master
 [ico-scrutinizer]: https://img.shields.io/scrutinizer/coverage/g/DavidePastore/LoremPixel-Twig-Extension.svg?style=flat-square
 [ico-code-quality]: https://img.shields.io/scrutinizer/g/davidepastore/LoremPixel-Twig-Extension.svg?style=flat-square
 [ico-downloads]: https://img.shields.io/packagist/dt/davidepastore/LoremPixel-Twig-Extension.svg?style=flat-square
@@ -77,7 +77,7 @@ This library is released under the [MIT license](http://opensource.org/licenses/
 
 [link-lorempixel]: http://lorempixel.com/
 [link-packagist]: https://packagist.org/packages/davidepastore/LoremPixel-Twig-Extension
-[link-github-actions]: https://github.com/DavidePastore/LoremPixel-Twig-Extension/actions?query=workflow%3A%22Continuous+Integration%22
+[link-github-actions]: https://github.com/DavidePastore/LoremPixel-Twig-Extension/actions/workflows/continuous-integration.yml
 [link-scrutinizer]: https://scrutinizer-ci.com/g/DavidePastore/LoremPixel-Twig-Extension/code-structure
 [link-code-quality]: https://scrutinizer-ci.com/g/DavidePastore/LoremPixel-Twig-Extension
 [link-downloads]: https://packagist.org/packages/davidepastore/LoremPixel-Twig-Extension
