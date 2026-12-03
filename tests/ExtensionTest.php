@@ -3,9 +3,9 @@
 namespace Tests\LoremPixelTwigExtension;
 
 use LoremPixelTwigExtension\LoremPixelTwigExtension;
-use Twig_Test_IntegrationTestCase;
+use Twig\Test\IntegrationTestCase;
 
-class ExtensionTest extends Twig_Test_IntegrationTestCase
+class ExtensionTest extends IntegrationTestCase
 {
     protected function getExtensions()
     {
@@ -14,8 +14,8 @@ class ExtensionTest extends Twig_Test_IntegrationTestCase
         ];
     }
 
-    protected function getFixturesDir()
+    protected static function getFixturesDirectory(): string
     {
-        return __DIR__.'/ExtensionFixture/';
+        return __DIR__.'/ExtensionFixture';
     }
 }
