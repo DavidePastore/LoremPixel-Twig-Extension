@@ -2,13 +2,13 @@
 
 namespace LoremPixelTwigExtension;
 
-use Twig_Extension;
-use Twig_SimpleFunction;
+use Twig\Extension\AbstractExtension;
+use Twig\TwigFunction;
 
 /**
  * Twig extension for LoremPixel integration.
  */
-class LoremPixelTwigExtension extends Twig_Extension
+class LoremPixelTwigExtension extends AbstractExtension
 {
     /**
      * The host of the lorempixel service.
@@ -18,24 +18,14 @@ class LoremPixelTwigExtension extends Twig_Extension
     private $HOST = 'http://lorempixel.com/';
 
     /**
-     * The name of the extension.
-     *
-     * @return string Returns the nmae of the extension.
-     */
-    public function getName()
-    {
-        return 'lorempixel';
-    }
-
-    /**
      * Get the extension related functions.
      *
-     * @return Twig_SimpleFunction[] Returns the extension related functions.
+     * @return TwigFunction[] Returns the extension related functions.
      */
     public function getFunctions()
     {
         return [
-            new Twig_SimpleFunction(
+            new TwigFunction(
                 'lorempixel',
                 [$this, 'generateLoremPixelImageUrl'],
                 ['is_safe' => ['html']]

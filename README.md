@@ -8,7 +8,12 @@
 [![Total Downloads][ico-downloads]][link-downloads]
 [![PSR2 Conformance][ico-styleci]][link-styleci]
 
-This library integrates [LoremPixel][link-lorempixel] service into [Twig](http://twig.sensiolabs.org/). You can use it to generate random image urls that you can use as placeholders in your application.
+This library integrates [LoremPixel][link-lorempixel] service into [Twig](https://twig.symfony.com/). You can use it to generate random image urls that you can use as placeholders in your application.
+
+## Requirements
+
+- PHP 8.1 or later
+- Twig 3.27 or later
 
 ## Installation
 
@@ -19,6 +24,8 @@ This library integrates [LoremPixel][link-lorempixel] service into [Twig](http:/
 Add `LoremPixelTwigExtension` to your Twig extensions:
 
 ```php
+use LoremPixelTwigExtension\LoremPixelTwigExtension;
+
 $twig->addExtension(new LoremPixelTwigExtension());
 ```
 
@@ -45,7 +52,7 @@ An example with all the parameters could be:
 ## Testing
 
 ``` bash
-$ phpunit
+$ vendor/bin/phpunit
 ```
 
 ## Contributing
